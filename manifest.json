@@ -1,6 +1,6 @@
-{"version":"c422023",
- "url":"https://azamatone.github.io/cavline-ota/images/c422023.bin",
- "sha256":"0c2822d92eaf29aa0edaae0ad9b71c34a3e921ae3f1cf7f86641f8859128a39d",
- "size":1403760,
- "rollout":"all",
+{"version":"9fe0509",
+ "url":"https://azamatone.github.io/cavline-ota/images/9fe0509.bin",
+ "sha256":"69526caf308276f7c8492fe9b1085e823ee63551489c7621330745907fc81a88",
+ "size":1404880,
+ "rollout":["CVL-TS1-26-000001"],
  "min_battery_mv":3100}
