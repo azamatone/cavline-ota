@@ -1,0 +1,6 @@
+{"version":"d6a32c3",
+ "url":"https://azamatone.github.io/cavline-ota/images/d6a32c3.bin",
+ "sha256":"99bb8e3a06bc40558eaa9fbe97b00f6086fe1c1f340ebe37802770026cf73da7",
+ "size":1403664,
+ "rollout":["CVL-TS1-26-000001"],
+ "min_battery_mv":3100}
